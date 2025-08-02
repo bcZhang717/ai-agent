@@ -29,6 +29,6 @@ knife4j:
   setting:
     language: zh_cn
     enable-footer-custom: true # 开启自定义footer
-    footer-custom-content: Produced by bcZhang | Copyright © 2025 - [项目源代码](https://gitee.com/xiao-jinglong) # 自定义footer内容
+    footer-custom-content: Produced by bcZhang | Copyright © 2025 - [项目源代码](https://gitee.com/xiao-jinglong/ai-agent) # 自定义footer内容
 
 

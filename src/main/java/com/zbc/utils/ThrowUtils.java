@@ -1,6 +1,7 @@
-package com.zbc.exception;
+package com.zbc.utils;
 
 import com.zbc.enums.ErrorCodeEnum;
+import com.zbc.exception.BusinessException;
 
 /**
  * 封装异常工具类

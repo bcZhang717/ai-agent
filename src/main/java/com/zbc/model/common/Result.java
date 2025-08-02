@@ -12,6 +12,7 @@ import java.io.Serializable;
  */
 @Data
 public class Result<T> implements Serializable {
+
     /**
      * 响应码
      */
@@ -20,16 +21,16 @@ public class Result<T> implements Serializable {
     /**
      * 描述信息
      */
-    private String msg;
+    private String message;
 
     /**
      * 响应数据
      */
     private T data;
 
-    public Result(Integer code, String msg, T data) {
+    public Result(Integer code, String message, T data) {
         this.code = code;
-        this.msg = msg;
+        this.message = message;
         this.data = data;
     }
 
@@ -42,22 +43,22 @@ public class Result<T> implements Serializable {
     }
 
     public static <T> Result<T> success() {
-        return new Result<T>(0, "OK", null);
+        return new Result<>(0, "OK", null);
     }
 
     public static <T> Result<T> success(T data) {
-        return new Result<T>(0, "OK", data);
+        return new Result<>(0, "OK", data);
     }
 
-    public static <T> Result<T> error(int code, String msg) {
-        return new Result<>(code, msg, null);
+    public static <T> Result<T> error(int code, String message) {
+        return new Result<>(code, message, null);
     }
 
     public static Result<?> error(ErrorCodeEnum errorCode) {
         return new Result<>(errorCode);
     }
 
-    public static Result<?> error(ErrorCodeEnum errorCode, String msg) {
-        return new Result<>(errorCode.getCode(), msg, null);
+    public static Result<?> error(ErrorCodeEnum errorCode, String message) {
+        return new Result<>(errorCode.getCode(), message, null);
     }
 }
